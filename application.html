@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For My Dearest Girl 💕</title>
+<link rel="stylesheet" href="style.css">
+<link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+</head>
+<body>
+
+<div id="hearts"></div>
+
+<div id="login">
+    <div class="login-card">
+        <h1>For You 💗</h1>
+        <p>A little secret place made just for you.</p>
+
+        <input type="password" id="password"
+        placeholder="Enter our secret password">
+
+        <button onclick="login()">Unlock My Heart ♡</button>
+
+        <div id="loginError"></div>
+    </div>
+</div>
+
+<!-- WELCOME POPUP -->
+
+<div class="popup-bg" id="welcomePopup">
+    <div class="popup">
+        <h2>welcome my Dearest Girl💕</h2>
+        <p>I've prepared something special for you.</p>
+        <br>
+        <button onclick="closeWelcome()">Open Your Surprise ♡</button>
+    </div>
+</div>
+
+<!-- MAIN WEBSITE -->
+
+<div id="website">
+
+    <header>
+        <h1>My Little Love Corner 💗</h1>
+        <p>A LITTLE WORLD MADE JUST FOR YOU</p>
+    </header>
+
+    <nav>
+        <button onclick="showSection('letter')">💌 Love Letter</button>
+        <button onclick="showSection('music')">🎵 Playlist</button>
+        <button onclick="showSection('notes')">📝 Personal Notes</button>
+        <button onclick="showSection('gallery')">📸 Memories</button>
+    </nav>
+
+    <!-- LOVE LETTER -->
+
+    <div class="section active" id="letter">
+        <h2>To My Dearest Girl 💌</h2>
+
+        <div class="letter">
+My Dearest Girl,
+
+I made this little corner of the internet
+just for you.
+
+I hope whenever you visit this page,
+you remember how special you are.
+
+Thank you for being someone who makes
+ordinary days feel a little more beautiful.
+
+May this little website remind you that
+you are appreciated, valued, and loved.
+
+With all my heart,
+Your Favorite Person 💗
+        </div>
+    </div>
+
+    <!-- MUSIC PLAYLIST -->
+
+    <div class="section" id="music">
+        <h2>Our Little Playlist 🎶</h2>
+        <p style="text-align:center">
+            Songs that remind me of you.
+        </p>
+
+        <div class="playlist-item">
+            🎧 <strong>Sa Bawat sandali By Amiel Sol</strong><br>
+            <a href="https://open.spotify.com/track/06IkOr83qPqa3yYvrIjgxp?si=43bcdd0cf94a43fc"
+            target="_blank">LIsten Here ♡</a>
+        </div>
+
+        <div class="playlist-item">
+            🎧 <strong>About You By The 1975</strong><br>
+            <a href="https://open.spotify.com/track/3hEfpBHxgieRLz4t3kLNEg?si=e51e36bccc374485"
+            target="_blank">Listen Here ♡</a>
+        </div>
+
+        <div class="playlist-item">
+            🎧 <strong>Paraluman By Adie</strong><br>
+            <a href="https://open.spotify.com/track/2jbf9EytR7fzpSrPWAYCf9?si=c594b9fd36d146fa"
+            target="_blank">Listen Here ♡</a>
+        </div>
+    </div>
+
+    <!-- PERSONAL NOTES -->
+
+    <div class="section" id="notes">
+        <h2>Little Notes For You 📝</h2>
+
+        <div id="notesList">
+            <div class="note">You deserve all the happiness in the world. 💗</div>
+            <div class="note">Never forget how wonderful you are. 🌷</div>
+            <div class="note">Don't forget to take care of yourself. ♡</div>
+        </div>
+
+        <textarea id="newNote"
+        placeholder="Write a little note..."></textarea>
+
+        <button onclick="addNote()">Add My Note +</button>
+    </div>
+
+    <!-- PHOTO GALLERY -->
+
+    <div class="section" id="gallery">
+        <h2>Our Beautiful Memories 📸</h2>
+
+        <div class="gallery">
+            <img src="https://placehold.co/400x400/ffe4ec/c76d92?text=Photo+1" alt="Memory 1">
+            <img src="https://placehold.co/400x400/fce4ec/c76d92?text=Photo+2" alt="Memory 2">
+            <img src="https://placehold.co/400x400/ffe4ec/c76d92?text=Photo+3" alt="Memory 3">
+            <img src="https://placehold.co/400x400/fce4ec/c76d92?text=Photo+4" alt="Memory 4">
+        </div>
+
+        <p style="text-align:center;margin-top:15px">
+            Every picture holds a special memory. 💕
+        </p>
+    </div>
+
+    <footer>
+        Made with love, just for you. ♡
+    </footer>
+
+    <script src="script.js"></script>
+
+</div>
